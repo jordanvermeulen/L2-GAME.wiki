@@ -18,6 +18,8 @@ function touch edge = end game
 function keep score = +1/5 secs
 -playerYpos increase = spacebar
 
+# implications
+
 
  relevant implications for a game:
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
